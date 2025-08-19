@@ -223,16 +223,18 @@
 
         // --- Variabel Global & Konfigurasi Firebase ---
         const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
-        // INI KODE BARU DARI FIREBASE ANDA
+        // TEMPEL KODE INI SEBAGAI PENGGANTINYA
         const firebaseConfig = {
-            apiKey: "AIzaSyAEAmL_Mo0L1mHJ305REnJ-sc-YRpRz-e4",
-            authDomain: "absen-online-f7304.firebaseapp.com",
-            projectId: "absen-online-f7304",
-            storageBucket: "absen-online-f7304.firebasestorage.app",
-            messagingSenderId: "372581453511",
-            appId: "1:372581453511:web:d28e5cfc1f1f425357f8e2",
-            measurementId: "G-RYDC68FPPS"
+            apiKey: "AIzaSyAd7Wg4B2cWU4Z3oWnWhaiVYSzFmpHg",
+            authDomain: "absensi-sekolah-web-fe558.firebaseapp.com",
+            projectId: "absensi-sekolah-web-fe558",
+            storageBucket: "absensi-sekolah-web-fe558.appspot.com",
+            messagingSenderId: "1012899537546",
+            appId: "1:1012899537546:web:a321cdf1cb83d263fc9c373",
+            measurementId: "G-9J04M9TH69"
         };
+
+
         const app = initializeApp(firebaseConfig);
         const auth = getAuth(app);
         const db = getFirestore(app);
